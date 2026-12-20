@@ -93,7 +93,6 @@ brew "orca" # Orca - AI-powered development tools
 brew "headroom" # Headroom - AI assistant for terminal and development
 
 # macOS Applications
-cask "arc" # Recursively search directories for a regex pattern
 cask "discord" # Voice and text chat for communities
 cask "docker-desktop" # Application for building and sharing containerized applications
 cask "dotnet-runtime" # Microsoft .NET runtime

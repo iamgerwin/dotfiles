@@ -59,7 +59,6 @@ brew "zsh"                                 # UNIX shell (command interpreter)
 brew "oven-sh/bun/bun"                     # Fast all-in-one JavaScript runtime
 
 # macOS Applications
-cask "arc"                                 # The internet computer browser
 cask "discord"                             # Voice and text chat for communities
 cask "docker-desktop"                      # Application for building and sharing containerized applications
 cask "dotnet-runtime"                      # Microsoft .NET runtime
