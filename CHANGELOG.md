@@ -15,6 +15,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   and arguments after `--` are not mistaken for `-R/--repo`. A mapped account
   without a token fails closed. Works under `nounset`, never traces the token,
   and matches host aliases case-insensitively.
+- README "Applications (Homebrew Casks)" section listing every app the `Brewfile`
+  installs, including Zen (`brew install --cask zen`).
+
+### Changed
+- `Brewfile.lock.commented` now mirrors the `Brewfile` exactly (same entries and
+  sections); stale entries for packages no longer installed were dropped.
+- README marks Ghostty, Warp and WezTerm as optional, since the `Brewfile` does
+  not install them.
+
+### Fixed
+- Copy-pasted `Brewfile` comments for `gh`, `zed`, `zen` and `crush`.
+
+### Removed
+- Arc browser (`cask "arc"`) from the `Brewfile`.
 
 ## [0.1.0] - 2026-10-19
 

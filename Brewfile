@@ -8,7 +8,7 @@ brew "bat" # Cat clone with syntax highlighting
 brew "bottom" # Yet another cross-platform graphical process/system monitor
 brew "btop" # Resource monitor that shows usage and stats
 brew "chezmoi" # Manage your dotfiles across multiple machines
-brew "charmbracelet/tap/crush" # Compress URLs to make them shareable
+brew "charmbracelet/tap/crush" # Glamorous AI coding agent for your terminal
 brew "mole" # Deep clean and optimize your Mac
 
 # Elixir Development
@@ -43,7 +43,7 @@ brew "fish" # User-friendly command line shell
 brew "nushell" # Modern shell written in Rust with structured data pipelines
 brew "flyctl" # Command line tools for Fly.io
 brew "fzf" # Command-line fuzzy finder
-brew "gh" # Cat clone with syntax highlighting
+brew "gh" # GitHub command-line tool
 brew "git" # Distributed version control system
 brew "git-delta" # Syntax-highlighting pager for git and diff output
 brew "git-filter-repo" # Quickly rewrite git repository history
@@ -93,7 +93,6 @@ brew "orca" # Orca - AI-powered development tools
 brew "headroom" # Headroom - AI assistant for terminal and development
 
 # macOS Applications
-cask "arc" # Recursively search directories for a regex pattern
 cask "discord" # Voice and text chat for communities
 cask "docker-desktop" # Application for building and sharing containerized applications
 cask "dotnet-runtime" # Microsoft .NET runtime
@@ -135,8 +134,8 @@ cask "visual-studio-code" # Open-source code editor
 cask "vlc" # Multimedia player
 cask "whatsapp" # Messaging app
 cask "wombat" # Cross-platform file manager
-cask "zed" # Application for building and sharing containerized applications
-cask "zen" # Sort of like top or htop but with zoom-able charts
+cask "zed" # High-performance, multiplayer code editor
+cask "zen" # Privacy-focused web browser (Firefox-based)
 
 # VS Code Extensions
 vscode "anthropic.claude-code" # Claude AI assistant for VS Code
