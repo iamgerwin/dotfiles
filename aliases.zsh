@@ -129,6 +129,7 @@ alias port='lsof -i -P -n | grep LISTEN'
 alias clauded='SHELL=/bin/bash claude --dangerously-skip-permissions'
 alias claude='SHELL=/bin/bash claude'
 alias codex='nocorrect codex'
+alias opencoded='opencode --auto'
 
 # AI Prompts Management
 alias aip='ai-prompt'
