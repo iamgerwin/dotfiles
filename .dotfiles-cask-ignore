@@ -38,3 +38,5 @@ opera-air        # App source missing error
 whatsapp         # Already an App conflict
 logitech-options # Requires password prompt then fails - not suitable for automation
 windsurf
+docker-desktop   # Manual version management preference
+firefox@developer-edition  # Manual version management preference

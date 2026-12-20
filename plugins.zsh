@@ -28,6 +28,10 @@ if [[ -d "$HOME/.oh-my-zsh" ]]; then
         z
     )
     
+    # zsh-autosuggestions must be configured before sourcing oh-my-zsh
+    ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=#999"
+    ZSH_AUTOSUGGEST_STRATEGY=(history completion)
+
     # Load Oh My Zsh
     source $ZSH/oh-my-zsh.sh
 fi
@@ -73,10 +77,6 @@ fi
 if type brew &>/dev/null; then
     FPATH="$(brew --prefix)/share/zsh/site-functions:${FPATH}"
 fi
-
-# zsh-autosuggestions configuration
-ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=#999"
-ZSH_AUTOSUGGEST_STRATEGY=(history completion)
 
 # Enable extended globbing
 setopt EXTENDED_GLOB
