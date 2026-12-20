@@ -305,18 +305,18 @@ This reduces noise from vendor issues and prevents blocking operations.
 
 ### Terminal Setup Tools
 
-The dotfiles now include comprehensive terminal setup tools for an enhanced development environment:
+The dotfiles include terminal setup tools for an enhanced development environment. Everything below is installed from the `Brewfile` unless marked *optional*.
 
 #### Terminal Emulators
-- **Ghostty**: Fast, feature-rich terminal emulator with GPU acceleration
-- **Warp**: Modern, Rust-based terminal with AI features (already included)
-- **WezTerm**: GPU-accelerated cross-platform terminal emulator
-- **iTerm2**: Traditional favorite terminal for macOS (already included)
+- **iTerm2**: Traditional favorite terminal for macOS
+- **Ghostty** *(optional)*: Fast, feature-rich terminal emulator with GPU acceleration (`brew install --cask ghostty`)
+- **Warp** *(optional)*: Modern, Rust-based terminal with AI features (`brew install --cask warp`)
+- **WezTerm** *(optional)*: GPU-accelerated cross-platform terminal emulator (`brew install --cask wezterm`)
 
 #### Modern Shells
 - **Fish**: User-friendly command line shell with auto-suggestions
 - **Nushell**: Modern shell written in Rust with structured data pipelines
-- **Zsh**: UNIX shell with Oh My Zsh framework (already included)
+- **Zsh**: UNIX shell with Oh My Zsh framework
 
 #### Terminal Multiplexers
 - **Tmux**: Terminal multiplexer for managing multiple sessions
@@ -331,7 +331,7 @@ The dotfiles now include comprehensive terminal setup tools for an enhanced deve
 - **FZF**: Command-line fuzzy finder for quick navigation
 
 #### Modern CLI Tools
-- **Exa/Eza**: Modern replacement for `ls` with colors and icons
+- **Eza**: Modern replacement for `ls` with colors and icons
 - **Bat**: Cat clone with syntax highlighting
 - **Ripgrep**: Ultra-fast recursive search
 - **Fd**: Simple, fast alternative to `find`
@@ -340,9 +340,33 @@ The dotfiles now include comprehensive terminal setup tools for an enhanced deve
 #### Fonts
 The setup includes JetBrains Mono and other Nerd Fonts for proper icon display in terminals.
 
+### Applications (Homebrew Casks)
+
+These macOS apps are installed from the `Brewfile`:
+
+| Category | Apps (cask) |
+|----------|-------------|
+| Browsers | Zen (`zen`), Google Chrome (`google-chrome`, `google-chrome@canary`), Firefox Developer Edition (`firefox@developer-edition`), Opera (`opera`) |
+| Editors & IDEs | Visual Studio Code (`visual-studio-code`), Zed (`zed`) |
+| AI Tools | Claude Code (`claude-code@latest`), Codex (`codex`) |
+| Development | Docker Desktop (`docker-desktop`), Laravel Herd (`herd`), Postman (`postman`), TablePlus (`tableplus`), Sourcetree (`sourcetree`), Flutter (`flutter`), .NET Runtime (`dotnet-runtime`) |
+| Terminal | iTerm2 (`iterm2`) |
+| Productivity | Raycast (`raycast`), Notion (`notion`), Obsidian (`obsidian`), LastPass (`lastpass`), Wombat (`wombat`) |
+| Communication | Discord (`discord`), WhatsApp (`whatsapp`) |
+| Media | IINA (`iina`), VLC (`vlc`), Transmission (`transmission`) |
+| Utilities | Jiggler (`jiggler`), KeyboardCleanTool (`keyboardcleantool`), Macs Fan Control (`macs-fan-control`) |
+
+Fonts (Nerd Fonts, Fira Code, Meslo, Monaspace, JetBrains Mono) and VS Code extensions are also listed in the `Brewfile`.
+
+To install a single app without running the full bundle, e.g. Zen:
+
+```bash
+brew install --cask zen
+```
+
 ### Package Management
 
-The `Brewfile` contains all Homebrew packages, casks, and fonts. To manage packages:
+The `Brewfile` is the source of truth for everything the installer sets up (`setup.sh` runs `brew bundle install` against it). `Brewfile.lock.commented` mirrors the same entries with curated comments and is used by `scripts/preserve-brewfile-comments.sh`, so keep both files in sync when adding or removing a package. To manage packages:
 
 ```bash
 # Install all packages
