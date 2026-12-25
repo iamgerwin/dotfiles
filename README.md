@@ -348,7 +348,7 @@ These macOS apps are installed from the `Brewfile`:
 |----------|-------------|
 | Browsers | Zen (`zen`), Google Chrome (`google-chrome`, `google-chrome@canary`), Firefox Developer Edition (`firefox@developer-edition`), Opera (`opera`) |
 | Editors & IDEs | Visual Studio Code (`visual-studio-code`), Zed (`zed`) |
-| AI Tools | Claude Code (`claude-code@latest`), Codex (`codex`) |
+| AI Tools | Claude Code (`claude-code@latest`), Codex (`codex`), Orca (`stablyai/orca/orca`) |
 | Development | Docker Desktop (`docker-desktop`), Laravel Herd (`herd`), Postman (`postman`), TablePlus (`tableplus`), Sourcetree (`sourcetree`), Flutter (`flutter`), .NET Runtime (`dotnet-runtime`) |
 | Terminal | iTerm2 (`iterm2`) |
 | Productivity | Raycast (`raycast`), Notion (`notion`), Obsidian (`obsidian`), LastPass (`lastpass`), Wombat (`wombat`) |
@@ -462,7 +462,10 @@ not undo previously enabled PAM settings.
 
 ### Updating AI/LLM CLI Tools
 
-The dotfiles include automated updates for AI CLI tools like `gemini-cli`, `codex`, `orca`, `headroom`, and `claude-code`, as well as the supporting `rtk` and `gh-stack` CLI extensions (see [docs/ai-tools/INSTALLATION.md](docs/ai-tools/INSTALLATION.md) for install/update/uninstall details):
+For the Orca desktop app, use `brew install --cask stablyai/orca/orca` and
+`brew upgrade --cask stablyai/orca/orca`. The short name `orca` belongs to Plotly.
+See the [AI tools guide](docs/ai-tools/INSTALLATION.md) for the direct download
+and other installation options.
 
 ```bash
 # Update AI tools as part of full system update

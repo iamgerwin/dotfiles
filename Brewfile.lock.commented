@@ -2,6 +2,7 @@
 tap "aws/tap"                              # AWS tools
 tap "charmbracelet/tap"                    # Charm shell tools and utilities
 tap "oven-sh/bun"                          # Bun JavaScript runtime
+tap "stablyai/orca"                        # Orca desktop app
 
 # Command Line Tools & Development
 brew "bat"                                 # Cat clone with syntax highlighting
@@ -89,7 +90,6 @@ brew "gemini-cli"                          # Google Gemini CLI
 cask "codex"                               # OpenAI Codex application
 brew "opencode"                            # OpenCode - Terminal-based AI coding assistant
 brew "rtk"                                 # rtk-ai - Token-optimized CLI proxy for Claude Code, Codex, and OpenCode
-brew "orca"                                # Orca - AI-powered development tools
 brew "headroom"                            # Headroom - AI assistant for terminal and development
 
 # macOS Applications
@@ -125,6 +125,7 @@ cask "macs-fan-control"                    # Control fans on Apple computers
 cask "notion"                              # All-in-one workspace for notes and collaboration
 cask "obsidian"                            # Knowledge base that works on local Markdown files
 cask "opera"                               # Web browser with built-in VPN
+cask "stablyai/orca/orca"                  # Orca agent development environment
 cask "postman"                             # API development and testing platform
 cask "raycast"                             # Productivity launcher and command palette for macOS
 cask "sourcetree"                          # Git GUI client

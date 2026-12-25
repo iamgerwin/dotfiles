@@ -25,6 +25,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   not install them.
 
 ### Fixed
+- Install Stably's Orca desktop app via `stablyai/orca/orca` and document a
+  direct download if the Homebrew tap is unavailable.
 - Copy-pasted `Brewfile` comments for `gh`, `zed`, `zen` and `crush`.
 
 ### Removed

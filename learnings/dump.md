@@ -4,6 +4,14 @@ Read this before making changes. Add concrete lessons as they are discovered,
 link their regression tests, and revise entries when the behavior changes.
 README owns usage and release instructions; CHANGELOG owns user-visible history.
 
+## Check the publisher when Homebrew names collide
+
+- **Symptom:** Homebrew found no Orca formula and the short cask name selected Plotly.
+- **Cause:** The Brewfile used the product name as a formula token.
+- **Prevention:** Check the vendor's install command and keep the fully qualified
+  cask in both manifests and the manual instructions.
+- **Evidence:** `tests/orca_test.py` checks the Stably tap and cask offline.
+
 ## Authentication must stay on the foreground terminal
 
 - **Symptom:** Homebrew cask updates wait for credentials inside captured output

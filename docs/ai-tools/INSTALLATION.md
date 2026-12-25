@@ -14,7 +14,7 @@ Run the Homebrew installation script which includes an option to install AI tool
 
 The script will:
 1. Install or update Homebrew
-2. Prompt you to install AI CLI tools (Claude, Gemini, Codex, OpenCode, Orca, Headroom)
+2. Prompt you to install Claude, Gemini and Codex
 3. Optionally configure API keys immediately
 
 ### Option 2: Manual Installation
@@ -34,12 +34,17 @@ brew install --cask codex
 # Install OpenCode (terminal-based AI coding assistant)
 brew install opencode
 
-# Install Orca (AI-powered development tools)
-brew install orca
+# Install Orca (desktop app, also included in the Brewfile)
+brew install --cask stablyai/orca/orca
 
 # Install Headroom (AI assistant for terminal and development)
 brew install headroom
 ```
+
+Use `brew upgrade --cask stablyai/orca/orca` to update Orca. The short name
+`orca` selects Plotly's chart exporter. If the tap is unavailable, download the
+Apple Silicon or Intel DMG from [Orca's official installation page](https://orca.dev/docs/install)
+and drag Orca into Applications. Use **Settings → General → Updates** for that installation.
 
 Then configure API keys:
 
